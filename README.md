@@ -26,10 +26,16 @@
 
 ## Selected interfaces
 
+
 <table>
-<tr><td width="32%"><b><a href="https://github.com/royallearner/STUDYBUD">STUDYBUD</a></b></td><td>STUDYBUD is a community-driven discussion platform built with Django that allows users to create and join topic-based rooms. It enables knowledge sharing through room discussions, messaging, user profile customization, topic browsing, and participant tracking.<br/><sub>HTML · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/royallearner/WT_Drive">WT_Drive</a></b></td><td>A place to access all the material of Web Technologies Subject along with interactive learning page.<br/><sub>HTML · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/royallearner/one-stop-for-cloud-computing">one-stop-for-cloud-computing</a></b></td><td>One stop with all revision notes, assignments and its solutions<br/><sub>HTML · 0 stars</sub></td></tr>
+<tr><td width="32%"><b><a href="https://github.com/royallearner/STUDYBUD">STUDYBUD</a></b></td><td>STUDYBUD is a community-driven discussion platform built with Django that allows users to create and join topic-based rooms. It enables knowledge sharing through room discussions, messaging, user profile customization, topic browsing, and participant tracking.<br/><sub>HTML · DJANGO · PYTHON</sub></td></tr>
+
+<tr><td width="32%"><b><a href="https://github.com/royallearner/Quantum_Random_Number_Generator">Quantum_Random_Number_Generator</a></b></td><td>A modular Streamlit web application that generates random integers within a user-defined range using Qiskit and Qiskit Aer. It separates UI state and layout (app.py) from quantum circuit construction, sampling, and visualization (qrng.py), and includes a stubbed path for IBM Quantum execution.<br/><sub>PYTHON · STREAMLIT · QISKIT</sub></td></tr>
+
+<tr><td width="32%"><b><a href="https://github.com/royallearner/one-stop-for-cloud-computing">one-stop-for-cloud-computing</a></b></td><td>One stop with all revision notes, assignments and its solutions<br/><sub>HTML</sub></td></tr>
+
+<tr><td width="32%"><b><a href="https://github.com/royallearner/WT_Drive">WT_Drive</a></b></td><td>A place to access all the material of Web Technologies Subject along with interactive learning page.<br/><sub>HTML</sub></td></tr>
+
 </table>
 
 
